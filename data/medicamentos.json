@@ -2,14 +2,6 @@
   "_ajuda": "Edite este arquivo para mudar a lista. periodo: manha | tarde | noite (manha e tarde = plantao diurno, noite = plantao noturno). horario: HH:MM ou vazio. icone e opcional (padrao 💊). Opcional: plantao = D | N | A (A = diurno e noturno) para forcar o plantao. Opcional: alerta = texto que aparece num modal ao tocar no icone de aviso do remedio. Opcional: generico (nome do principio ativo) e paraQueServe (resumo) = aparecem no tooltip do icone de interrogacao.",
   "medicamentos": [
     {
-      "nome": "Salbutamol 100 mcg/dose",
-      "horario": "00:00",
-      "dose": "6 jatos",
-      "periodo": "manha",
-      "obs": "6 jatos com intervalo de 10 segundos entre os jatos.",
-      "alerta": "Confirmar o intervalo entre jatos. A folha indica 00h. Confirmar com a equipe antes de antecipar para 22h."
-    },
-    {
       "nome": "Omeprazol 20 mg",
       "horario": "06:00",
       "dose": "1 cápsula",
@@ -148,6 +140,15 @@
       "periodo": "noite",
       "obs": "Via oral.",
       "alerta": "Impresso 22h. Anotação de 20h. Confirmar."
+    },
+    {
+      "nome": "Salbutamol 100 mcg/dose",
+      "horario": "00:00",
+      "dose": "6 jatos",
+      "periodo": "noite",
+      "obs": "6 jatos com intervalo de 10 segundos entre os jatos.",
+      "alerta": "Confirmar o intervalo entre jatos. A folha indica 00h. Confirmar com a equipe antes de antecipar para 22h.",
+      "plantao": "N"
     }
   ],
   "afericoes": [
