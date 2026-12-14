@@ -1,55 +1,267 @@
 {
   "_ajuda": "Edite este arquivo para mudar a lista. periodo: manha | tarde | noite (manha e tarde = plantao diurno, noite = plantao noturno). horario: HH:MM ou vazio. icone e opcional (padrao 💊). Opcional: plantao = D | N | A (A = diurno e noturno) para forcar o plantao. Opcional: alerta = texto que aparece num modal ao tocar no icone de aviso do remedio. Opcional: generico (nome do principio ativo) e paraQueServe (resumo) = aparecem no tooltip do icone de interrogacao.",
-
   "medicamentos": [
-    { "nome": "Omeprazol", "horario": "06:00", "dose": "2cp", "periodo": "manha",
-      "generico": "Omeprazol", "paraQueServe": "Reduz a produção de ácido no estômago. Protege contra gastrite, refluxo e úlcera." },
-    { "nome": "Budesonida", "horario": "07:00", "dose": "", "periodo": "manha", "obs": "2 jatos em cada nariz",
-      "generico": "Budesonida", "paraQueServe": "Corticoide nasal. Reduz a inflamação e o inchaço do nariz (rinite)." },
-    { "nome": "Losartana", "horario": "08:00", "dose": "1cp", "periodo": "manha",
-      "generico": "Losartana potássica", "paraQueServe": "Controla a pressão alta e protege o coração e os rins." },
-    { "nome": "NeovangyMR", "horario": "08:00", "dose": "1cp", "periodo": "manha",
-      "generico": "Trimetazidina", "paraQueServe": "Antianginoso. Protege o músculo do coração e ajuda a reduzir crises de angina (dor no peito)." },
-    { "nome": "Colchicina", "horario": "09:00", "dose": "1cp", "periodo": "manha",
-      "generico": "Colchicina", "paraQueServe": "Anti-inflamatório usado para tratar e prevenir crises de gota." },
-    { "nome": "Pomada de dexametasona", "horario": "", "dose": "", "periodo": "manha", "obs": "no dedo após o banho",
-      "generico": "Dexametasona (uso tópico)", "paraQueServe": "Corticoide para a pele. Reduz inflamação, vermelhidão e coceira." },
-    { "nome": "Pomada na barriga", "horario": "", "dose": "", "periodo": "manha", "icone": "🧴" },
-
-    { "nome": "AAS", "horario": "14:00", "dose": "1cp", "periodo": "tarde",
-      "generico": "Ácido acetilsalicílico", "paraQueServe": "Em dose baixa, deixa o sangue menos “grudento” e previne coágulos no coração e no cérebro." },
-
-    { "nome": "Bisoprolol", "horario": "18:00", "dose": "1cp", "periodo": "noite",
-      "generico": "Bisoprolol", "paraQueServe": "Betabloqueador. Reduz a frequência do coração e a pressão, protegendo o coração." },
-    { "nome": "Anlodipino 5mg", "horario": "18:00", "dose": "2cp", "periodo": "noite",
-      "generico": "Anlodipino", "paraQueServe": "Relaxa os vasos sanguíneos. Usado para controlar a pressão alta." },
-    { "nome": "Alopurinol", "horario": "18:00", "dose": "1cp", "periodo": "noite",
-      "generico": "Alopurinol", "paraQueServe": "Reduz o ácido úrico no sangue. Previne crises de gota.",
-      "alerta": "Se o Alopurinol não vier junto com os outros remédios deste horário, administre o comprimido da caixa dele. Na dúvida, pergunte no grupo." },
-    { "nome": "Budesonida", "horario": "19:00", "dose": "", "periodo": "noite", "obs": "2 jatos em cada nariz",
-      "generico": "Budesonida", "paraQueServe": "Corticoide nasal. Reduz a inflamação e o inchaço do nariz (rinite)." },
-    { "nome": "NeovangyMR", "horario": "20:00", "dose": "1cp", "periodo": "noite",
-      "generico": "Trimetazidina", "paraQueServe": "Antianginoso. Protege o músculo do coração e ajuda a reduzir crises de angina (dor no peito)." },
-    { "nome": "Enoxaparina (Injeção na barriga)", "horario": "21:00", "dose": "", "periodo": "noite", "icone": "💉",
-      "generico": "Enoxaparina sódica", "paraQueServe": "Anticoagulante injetável. Previne e trata trombose (coágulos nas veias)." },
-    { "nome": "Atorvastatina 10mg", "horario": "21:00", "dose": "4cp", "periodo": "noite",
-      "generico": "Atorvastatina cálcica", "paraQueServe": "Estatina. Reduz o colesterol e o risco de infarto e AVC." },
-    { "nome": "Losartana", "horario": "21:00", "dose": "1cp", "periodo": "noite",
-      "generico": "Losartana potássica", "paraQueServe": "Controla a pressão alta e protege o coração e os rins." },
-    { "nome": "Dexclorfeniramina", "horario": "22:00", "dose": "1cp", "periodo": "noite",
-      "generico": "Dexclorfeniramina", "paraQueServe": "Anti-histamínico. Alivia alergia e coceira; pode causar sono." },
-    { "nome": "Colchicina", "horario": "21:00", "dose": "1cp", "periodo": "noite",
-      "generico": "Colchicina", "paraQueServe": "Anti-inflamatório usado para tratar e prevenir crises de gota." },
-    { "nome": "Quetiapina", "horario": "22:00", "dose": "1/2cp", "periodo": "noite", "obs": "se insônia",
-      "generico": "Quetiapina", "paraQueServe": "Antipsicótico. Em dose baixa, ajuda no sono e na agitação." }
+    {
+      "nome": "Piperacilina 4 g + tazobactam 500 mg",
+      "horario": "06:00",
+      "dose": "1 frasco EV",
+      "periodo": "manha",
+      "obs": "A cada 6 h. Folha indica D3/7.",
+      "alerta": "Confirmar vigência, preparo e infusão com a equipe hospitalar.",
+      "icone": "💉"
+    },
+    {
+      "nome": "Dipirona sódica 500 mg/mL",
+      "horario": "06:00",
+      "dose": "1 ampola de 2 mL EV",
+      "periodo": "manha",
+      "obs": "Fixa, 6/6 h, conforme item 18.",
+      "alerta": "O item 4 indica se dor ou febre e o item 999 está riscado. Confirmar o esquema vigente. Não duplicar.",
+      "icone": "💉"
+    },
+    {
+      "nome": "Omeprazol 20 mg",
+      "horario": "06:00",
+      "dose": "1 cápsula",
+      "periodo": "manha",
+      "obs": "Pela manhã.",
+      "generico": "Omeprazol",
+      "paraQueServe": "Reduz a produção de ácido no estômago. Protege contra gastrite, refluxo e úlcera."
+    },
+    {
+      "nome": "Salbutamol 100 mcg/dose",
+      "horario": "06:00",
+      "dose": "6 jatos",
+      "periodo": "manha",
+      "obs": "Inalatório, 6/6 h. Intervalo de 10 segundos entre jatos informado pela família.",
+      "alerta": "Confirmar o intervalo entre jatos."
+    },
+    {
+      "nome": "Beclometasona 100 mcg + formoterol 6 mcg + glicopirrônio 12,5 mcg (Tribow a confirmar)",
+      "horario": "06:00",
+      "dose": "2 jatos",
+      "periodo": "manha",
+      "obs": "Inalatório. Família informou 2 jatos com intervalo de 10 segundos.",
+      "alerta": "Confirmar produto e dose. A folha indica 1 frasco de 120 doses, 12/12 h, sem número de jatos legível."
+    },
+    {
+      "nome": "Losartana potássica 50 mg",
+      "horario": "09:00",
+      "dose": "1 comprimido",
+      "periodo": "manha",
+      "obs": "12/12 h.",
+      "generico": "Losartana potássica",
+      "paraQueServe": "Controla a pressão alta e protege o coração e os rins."
+    },
+    {
+      "nome": "Dexclorfeniramina 2 mg",
+      "horario": "10:00",
+      "dose": "1 comprimido",
+      "periodo": "manha",
+      "obs": "12/12 h. Observação impressa sobre tosse seca alérgica à noite.",
+      "generico": "Dexclorfeniramina",
+      "paraQueServe": "Anti-histamínico. Alivia alergia e coceira; pode causar sono."
+    },
+    {
+      "nome": "Anlodipino 5 mg",
+      "horario": "10:00",
+      "dose": "1 comprimido",
+      "periodo": "manha",
+      "obs": "Via oral.",
+      "alerta": "Impresso 10h. Há marcação de 18h. Confirmar.",
+      "generico": "Anlodipino",
+      "paraQueServe": "Relaxa os vasos sanguíneos. Usado para controlar a pressão alta."
+    },
+    {
+      "nome": "Piperacilina 4 g + tazobactam 500 mg",
+      "horario": "12:00",
+      "dose": "1 frasco EV",
+      "periodo": "manha",
+      "obs": "A cada 6 h. Folha indica D3/7.",
+      "alerta": "Confirmar vigência, preparo e infusão com a equipe hospitalar.",
+      "icone": "💉"
+    },
+    {
+      "nome": "Dipirona sódica 500 mg/mL",
+      "horario": "12:00",
+      "dose": "1 ampola de 2 mL EV",
+      "periodo": "manha",
+      "obs": "Fixa, 6/6 h, conforme item 18.",
+      "alerta": "O item 4 indica se dor ou febre e o item 999 está riscado. Confirmar o esquema vigente. Não duplicar.",
+      "icone": "💉"
+    },
+    {
+      "nome": "Salbutamol 100 mcg/dose",
+      "horario": "12:00",
+      "dose": "6 jatos",
+      "periodo": "manha",
+      "obs": "Inalatório, 6/6 h. Intervalo de 10 segundos entre jatos informado pela família.",
+      "alerta": "Confirmar o intervalo entre jatos."
+    },
+    {
+      "nome": "AAS 100 mg",
+      "horario": "14:00",
+      "dose": "1 comprimido",
+      "periodo": "tarde",
+      "obs": "Após o almoço.",
+      "generico": "Ácido acetilsalicílico",
+      "paraQueServe": "Em dose baixa, deixa o sangue menos “grudento” e previne coágulos no coração e no cérebro."
+    },
+    {
+      "nome": "Clopidogrel 75 mg",
+      "horario": "14:00",
+      "dose": "1 comprimido",
+      "periodo": "tarde",
+      "obs": "Via oral."
+    },
+    {
+      "nome": "Piperacilina 4 g + tazobactam 500 mg",
+      "horario": "18:00",
+      "dose": "1 frasco EV",
+      "periodo": "noite",
+      "obs": "A cada 6 h. Folha indica D3/7.",
+      "alerta": "Confirmar vigência, preparo e infusão com a equipe hospitalar.",
+      "icone": "💉"
+    },
+    {
+      "nome": "Dipirona sódica 500 mg/mL",
+      "horario": "18:00",
+      "dose": "1 ampola de 2 mL EV",
+      "periodo": "noite",
+      "obs": "Fixa, 6/6 h, conforme item 18.",
+      "alerta": "O item 4 indica se dor ou febre e o item 999 está riscado. Confirmar o esquema vigente. Não duplicar.",
+      "icone": "💉"
+    },
+    {
+      "nome": "Sinvastatina 40 mg",
+      "horario": "18:00",
+      "dose": "1 comprimido",
+      "periodo": "noite",
+      "obs": "Via oral.",
+      "alerta": "Impresso 18h. Anotação de 20h. Confirmar."
+    },
+    {
+      "nome": "Salbutamol 100 mcg/dose",
+      "horario": "18:00",
+      "dose": "6 jatos",
+      "periodo": "noite",
+      "obs": "Inalatório, 6/6 h. Intervalo de 10 segundos entre jatos informado pela família.",
+      "alerta": "Confirmar o intervalo entre jatos."
+    },
+    {
+      "nome": "Beclometasona 100 mcg + formoterol 6 mcg + glicopirrônio 12,5 mcg (Tribow a confirmar)",
+      "horario": "18:00",
+      "dose": "2 jatos",
+      "periodo": "noite",
+      "obs": "Inalatório. Família informou 2 jatos com intervalo de 10 segundos.",
+      "alerta": "Confirmar produto e dose. A folha indica 1 frasco de 120 doses, 12/12 h, sem número de jatos legível."
+    },
+    {
+      "nome": "Enoxaparina sódica 40 mg",
+      "horario": "20:00",
+      "dose": "1 seringa de 0,4 mL subcutânea",
+      "periodo": "noite",
+      "obs": "24/24 h.",
+      "alerta": "Impresso 20h. Há marcação de 18h. Confirmar.",
+      "generico": "Enoxaparina sódica",
+      "paraQueServe": "Anticoagulante injetável. Previne e trata trombose (coágulos nas veias).",
+      "icone": "💉"
+    },
+    {
+      "nome": "Losartana potássica 50 mg",
+      "horario": "21:00",
+      "dose": "1 comprimido",
+      "periodo": "noite",
+      "obs": "12/12 h.",
+      "generico": "Losartana potássica",
+      "paraQueServe": "Controla a pressão alta e protege o coração e os rins."
+    },
+    {
+      "nome": "Dexclorfeniramina 2 mg",
+      "horario": "22:00",
+      "dose": "1 comprimido",
+      "periodo": "noite",
+      "obs": "12/12 h. Observação impressa sobre tosse seca alérgica à noite.",
+      "generico": "Dexclorfeniramina",
+      "paraQueServe": "Anti-histamínico. Alivia alergia e coceira; pode causar sono."
+    },
+    {
+      "nome": "Clonazepam 0,5 mg",
+      "horario": "22:00",
+      "dose": "1 comprimido",
+      "periodo": "noite",
+      "obs": "Via oral.",
+      "alerta": "Impresso 22h. Anotação de 20h. Confirmar."
+    },
+    {
+      "nome": "Piperacilina 4 g + tazobactam 500 mg",
+      "horario": "00:00",
+      "dose": "1 frasco EV",
+      "periodo": "noite",
+      "obs": "A cada 6 h. Folha indica D3/7.",
+      "alerta": "Confirmar vigência, preparo e infusão com a equipe hospitalar.",
+      "icone": "💉"
+    },
+    {
+      "nome": "Dipirona sódica 500 mg/mL",
+      "horario": "00:00",
+      "dose": "1 ampola de 2 mL EV",
+      "periodo": "noite",
+      "obs": "Fixa, 6/6 h, conforme item 18.",
+      "alerta": "O item 4 indica se dor ou febre e o item 999 está riscado. Confirmar o esquema vigente. Não duplicar.",
+      "icone": "💉"
+    },
+    {
+      "nome": "Salbutamol 100 mcg/dose",
+      "horario": "00:00",
+      "dose": "6 jatos",
+      "periodo": "noite",
+      "obs": "Inalatório, 6/6 h. Intervalo de 10 segundos entre jatos informado pela família.",
+      "alerta": "Confirmar o intervalo entre jatos. A família sugeriu 22h para preservar o sono. A folha indica 00h. Confirmar antes de antecipar."
+    },
+    {
+      "nome": "Bromoprida 5 mg/mL",
+      "horario": "",
+      "dose": "1 ampola de 2 mL EV",
+      "periodo": "manha",
+      "obs": "Somente se náuseas ou vômitos. Folha indica 8/8 h.",
+      "alerta": "Se necessário. Confirmar com a equipe.",
+      "plantao": "A",
+      "icone": "💉"
+    },
+    {
+      "nome": "Furosemida 10 mg/mL",
+      "horario": "",
+      "dose": "2 ampolas de 2 mL EV",
+      "periodo": "manha",
+      "obs": "Horários pendentes de confirmação.",
+      "alerta": "Impressão indica 06h e 18h, 12/12 h. Observação indica 06h e 16h. Confirmar antes de agendar.",
+      "plantao": "A",
+      "icone": "💉"
+    }
   ],
-
   "afericoes": [
-    { "nome": "Pressão arterial", "unidade": "" },
-    { "nome": "Glicose",          "unidade": "mg/dL" },
-    { "nome": "Saturação",        "unidade": "%" },
-    { "nome": "Batimentos",       "unidade": "bpm" },
-    { "nome": "Temperatura",      "unidade": "°C" },
-        { "nome": "Peso",       "unidade": "kg" }
+    {
+      "nome": "Glicemia capilar (HGT)",
+      "unidade": "mg/dL",
+      "obs": "Impresso 00h, 06h, 12h e 18h. Confirmar horários com a equipe devido às anotações divergentes."
+    }
+  ],
+  "_aviso": "Transcrição hospitalar de 12 e 13/12/2026 para conferência. Confirmar a prescrição vigente com a equipe antes de usar. Horários impressos, com divergências indicadas nos alertas.",
+  "procedimentos": [
+    {
+      "nome": "Fisioterapia respiratória em paciente internado",
+      "horario": ""
+    },
+    {
+      "nome": "Glicemia capilar (HGT)",
+      "horario": "",
+      "obs": "Impresso 00h, 06h, 12h e 18h. Confirmar horários com a equipe devido às anotações divergentes. Correção com insulina regular conforme prescrição vigente da equipe."
+    },
+    {
+      "nome": "Curativo convencional do CVC",
+      "horario": "",
+      "obs": "Consta como contínuo na folha."
+    }
   ]
 }
