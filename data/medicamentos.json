@@ -2,57 +2,12 @@
   "_ajuda": "Edite este arquivo para mudar a lista. periodo: manha | tarde | noite (manha e tarde = plantao diurno, noite = plantao noturno). horario: HH:MM ou vazio. icone e opcional (padrao 💊). Opcional: plantao = D | N | A (A = diurno e noturno) para forcar o plantao. Opcional: alerta = texto que aparece num modal ao tocar no icone de aviso do remedio. Opcional: generico (nome do principio ativo) e paraQueServe (resumo) = aparecem no tooltip do icone de interrogacao.",
   "medicamentos": [
     {
-      "nome": "Piperacilina 4 g + tazobactam 500 mg",
-      "horario": "00:00",
-      "dose": "1 frasco EV",
-      "periodo": "manha",
-      "obs": "A cada 6 h. Folha indica D3/7.",
-      "alerta": "Confirmar vigência, preparo e infusão com a equipe hospitalar.",
-      "icone": "💉"
-    },
-    {
-      "nome": "Dipirona sódica 500 mg/mL",
-      "horario": "00:00",
-      "dose": "1 ampola de 2 mL EV",
-      "periodo": "manha",
-      "obs": "Fixa, 6/6 h, conforme item 18.",
-      "alerta": "O item 4 indica se dor ou febre e o item 999 está riscado. Confirmar o esquema vigente. Não duplicar.",
-      "icone": "💉"
-    },
-    {
       "nome": "Salbutamol 100 mcg/dose",
       "horario": "00:00",
       "dose": "6 jatos",
       "periodo": "manha",
-      "obs": "Inalatório, 6/6 h. Intervalo de 10 segundos entre jatos informado pela família.",
-      "alerta": "Confirmar o intervalo entre jatos. A família sugeriu 22h para preservar o sono. A folha indica 00h. Confirmar antes de antecipar."
-    },
-    {
-      "nome": "Bromoprida 5 mg/mL (somente se necessário)",
-      "horario": "00:00",
-      "dose": "1 ampola de 2 mL EV",
-      "periodo": "manha",
-      "obs": "Somente se náuseas ou vômitos. Folha indica 8/8 h.",
-      "alerta": "Horário de referência da folha. Somente se náuseas ou vômitos, conforme prescrição. Confirmar com a equipe.",
-      "icone": "💉"
-    },
-    {
-      "nome": "Piperacilina 4 g + tazobactam 500 mg",
-      "horario": "06:00",
-      "dose": "1 frasco EV",
-      "periodo": "manha",
-      "obs": "A cada 6 h. Folha indica D3/7.",
-      "alerta": "Confirmar vigência, preparo e infusão com a equipe hospitalar.",
-      "icone": "💉"
-    },
-    {
-      "nome": "Dipirona sódica 500 mg/mL",
-      "horario": "06:00",
-      "dose": "1 ampola de 2 mL EV",
-      "periodo": "manha",
-      "obs": "Fixa, 6/6 h, conforme item 18.",
-      "alerta": "O item 4 indica se dor ou febre e o item 999 está riscado. Confirmar o esquema vigente. Não duplicar.",
-      "icone": "💉"
+      "obs": "6 jatos com intervalo de 10 segundos entre os jatos.",
+      "alerta": "Confirmar o intervalo entre jatos. A folha indica 00h. Confirmar com a equipe antes de antecipar para 22h."
     },
     {
       "nome": "Omeprazol 20 mg",
@@ -68,7 +23,7 @@
       "horario": "06:00",
       "dose": "6 jatos",
       "periodo": "manha",
-      "obs": "Inalatório, 6/6 h. Intervalo de 10 segundos entre jatos informado pela família.",
+      "obs": "6 jatos com intervalo de 10 segundos entre os jatos.",
       "alerta": "Confirmar o intervalo entre jatos."
     },
     {
@@ -76,27 +31,9 @@
       "horario": "06:00",
       "dose": "2 jatos",
       "periodo": "manha",
-      "obs": "Inalatório. Família informou 2 jatos com intervalo de 10 segundos.",
+      "obs": "2 jatos com intervalo de 10 segundos entre os jatos.",
       "alerta": "Confirmar a dose. A folha indica 1 frasco de 120 doses, 12/12 h, sem número de jatos legível.",
       "generico": "Beclometasona 100 mcg + formoterol 6 mcg + glicopirrônio 12,5 mcg"
-    },
-    {
-      "nome": "Furosemida 10 mg/mL",
-      "horario": "06:00",
-      "dose": "2 ampolas de 2 mL EV",
-      "periodo": "manha",
-      "obs": "Divergência entre a grade e a observação. Confirmar com a equipe antes do uso.",
-      "alerta": "Impressão indica 06h e 18h, 12/12 h. Observação indica 06h e 16h. Confirmar antes de agendar.",
-      "icone": "💉"
-    },
-    {
-      "nome": "Bromoprida 5 mg/mL (somente se necessário)",
-      "horario": "08:00",
-      "dose": "1 ampola de 2 mL EV",
-      "periodo": "manha",
-      "obs": "Somente se náuseas ou vômitos. Folha indica 8/8 h.",
-      "alerta": "Horário de referência da folha. Somente se náuseas ou vômitos, conforme prescrição. Confirmar com a equipe.",
-      "icone": "💉"
     },
     {
       "nome": "Losartana potássica 50 mg",
@@ -127,29 +64,11 @@
       "paraQueServe": "Relaxa os vasos sanguíneos. Usado para controlar a pressão alta."
     },
     {
-      "nome": "Piperacilina 4 g + tazobactam 500 mg",
-      "horario": "12:00",
-      "dose": "1 frasco EV",
-      "periodo": "manha",
-      "obs": "A cada 6 h. Folha indica D3/7.",
-      "alerta": "Confirmar vigência, preparo e infusão com a equipe hospitalar.",
-      "icone": "💉"
-    },
-    {
-      "nome": "Dipirona sódica 500 mg/mL",
-      "horario": "12:00",
-      "dose": "1 ampola de 2 mL EV",
-      "periodo": "manha",
-      "obs": "Fixa, 6/6 h, conforme item 18.",
-      "alerta": "O item 4 indica se dor ou febre e o item 999 está riscado. Confirmar o esquema vigente. Não duplicar.",
-      "icone": "💉"
-    },
-    {
       "nome": "Salbutamol 100 mcg/dose",
       "horario": "12:00",
       "dose": "6 jatos",
       "periodo": "manha",
-      "obs": "Inalatório, 6/6 h. Intervalo de 10 segundos entre jatos informado pela família.",
+      "obs": "6 jatos com intervalo de 10 segundos entre os jatos.",
       "alerta": "Confirmar o intervalo entre jatos."
     },
     {
@@ -169,33 +88,6 @@
       "obs": "Via oral."
     },
     {
-      "nome": "Bromoprida 5 mg/mL (somente se necessário)",
-      "horario": "16:00",
-      "dose": "1 ampola de 2 mL EV",
-      "periodo": "manha",
-      "obs": "Somente se náuseas ou vômitos. Folha indica 8/8 h.",
-      "alerta": "Horário de referência da folha. Somente se náuseas ou vômitos, conforme prescrição. Confirmar com a equipe.",
-      "icone": "💉"
-    },
-    {
-      "nome": "Piperacilina 4 g + tazobactam 500 mg",
-      "horario": "18:00",
-      "dose": "1 frasco EV",
-      "periodo": "noite",
-      "obs": "A cada 6 h. Folha indica D3/7.",
-      "alerta": "Confirmar vigência, preparo e infusão com a equipe hospitalar.",
-      "icone": "💉"
-    },
-    {
-      "nome": "Dipirona sódica 500 mg/mL",
-      "horario": "18:00",
-      "dose": "1 ampola de 2 mL EV",
-      "periodo": "noite",
-      "obs": "Fixa, 6/6 h, conforme item 18.",
-      "alerta": "O item 4 indica se dor ou febre e o item 999 está riscado. Confirmar o esquema vigente. Não duplicar.",
-      "icone": "💉"
-    },
-    {
       "nome": "Sinvastatina 40 mg",
       "horario": "18:00",
       "dose": "1 comprimido",
@@ -208,7 +100,7 @@
       "horario": "18:00",
       "dose": "6 jatos",
       "periodo": "noite",
-      "obs": "Inalatório, 6/6 h. Intervalo de 10 segundos entre jatos informado pela família.",
+      "obs": "6 jatos com intervalo de 10 segundos entre os jatos.",
       "alerta": "Confirmar o intervalo entre jatos."
     },
     {
@@ -216,18 +108,9 @@
       "horario": "18:00",
       "dose": "2 jatos",
       "periodo": "noite",
-      "obs": "Inalatório. Família informou 2 jatos com intervalo de 10 segundos.",
+      "obs": "2 jatos com intervalo de 10 segundos entre os jatos.",
       "alerta": "Confirmar a dose. A folha indica 1 frasco de 120 doses, 12/12 h, sem número de jatos legível.",
       "generico": "Beclometasona 100 mcg + formoterol 6 mcg + glicopirrônio 12,5 mcg"
-    },
-    {
-      "nome": "Furosemida 10 mg/mL",
-      "horario": "18:00",
-      "dose": "2 ampolas de 2 mL EV",
-      "periodo": "noite",
-      "obs": "Divergência entre a grade e a observação. Confirmar com a equipe antes do uso.",
-      "alerta": "Impressão indica 06h e 18h, 12/12 h. Observação indica 06h e 16h. Confirmar antes de agendar.",
-      "icone": "💉"
     },
     {
       "nome": "Enoxaparina sódica 40 mg",
